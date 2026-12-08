@@ -25,8 +25,8 @@ github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXl
 github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/cpuid/v2 v2.4.2 h1:xRw7IZEsAgVCp6trS/DgWbTAqpixhmywgVgBjYGg1bQ=
 github.com/klauspost/cpuid/v2 v2.4.2/go.mod h1:19jmZ9mjzoF//ddRSUsv0zfBTJWh3QJh9FNxZTMrGxU=
-github.com/minio/minlz v1.3.1 h1:JLC839ysYVa8BG7GqNsqfvXFwtLbF2CVPx+qZx4q7Ig=
-github.com/minio/minlz v1.3.1/go.mod h1:fj3eN4Nve9WAwrYH000h2DpU5cYH1H2WwBJg+jEI0og=
+github.com/minio/minlz v1.3.2 h1:X8RTsYLzQ2KMiAudA+GVEZgCampaEMR5QRTVDYbudEE=
+github.com/minio/minlz v1.3.2/go.mod h1:o206WeWCfIgkQIroikyeb8J99bJxFU5qe77WVK+cK0A=
 github.com/nxadm/tail v1.4.4/go.mod h1:kenIhsEOeOJmVchQTgglprH7qJGnHDVpk1VPCcaMI8A=
 github.com/nxadm/tail v1.4.8/go.mod h1:+ncqLTQzXmGhMZNUePPaPqPvBxHAIsmXswZKocGu+AU=
 github.com/nxadm/tail v1.4.11 h1:8feyoE3OzPrcshW5/MJ4sGESc5cqmGkGCWlco4l0bqY=
@@ -47,8 +47,8 @@ github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUm
 github.com/yuin/goldmark v1.2.1/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
 github.com/zeebo/assert v1.3.0 h1:g7C04CbJuIDKNPFHmsk4hwZDO5O+kntRxzaUoNXj+IQ=
 github.com/zeebo/assert v1.3.0/go.mod h1:Pq9JiuJQpG8JLJdtkwrJESF0Foym2/D9XMU5ciN/wJ0=
-github.com/zeebo/xxh3 v1.1.1-0.20261118193009-e05079abbd7d h1:a2yajvl2URZKlmaXOk1kTh0hZ3bOJRonGBHOrlRSciQ=
-github.com/zeebo/xxh3 v1.1.1-0.20261118193009-e05079abbd7d/go.mod h1:IR4qoYVggP2yyTl79E8JnfrrokWf7PL72jnirdRGxA0=
+github.com/zeebo/xxh3 v1.1.1-0.20261202184556-c6fdb4dbc380 h1:naR+i1Zod/q2DBILxMZz1zOs7xK4B/UYQ4VO29OaxOY=
+github.com/zeebo/xxh3 v1.1.1-0.20261202184556-c6fdb4dbc380/go.mod h1:IR4qoYVggP2yyTl79E8JnfrrokWf7PL72jnirdRGxA0=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
 golang.org/x/crypto v0.0.0-20190308221718-c2843e01d9a2/go.mod h1:djNgcEr1/C05ACkg1iLfiJU5Ep61QUkGW8qpdssI0+w=
