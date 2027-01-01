@@ -7,7 +7,7 @@ require (
 	github.com/klauspost/compress v1.21.0
 	github.com/minio/minlz v1.3.3
 	github.com/onsi/ginkgo v1.16.5
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.3
 	github.com/stretchr/testify v1.12.1
 )
 
